@@ -1,0 +1,14 @@
+name: WorkFlow A - Manual Trigger
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        type: string
+
+jobs:
+  logger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Log message
+        run: echo "Hello, ${{ github.actor }}!"

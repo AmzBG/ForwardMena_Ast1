@@ -1,0 +1,13 @@
+name: WorkFlow B - Trigger on Merge to Main
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  merge_to_main:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Log message
+        run: echo "Changes merged to main"
